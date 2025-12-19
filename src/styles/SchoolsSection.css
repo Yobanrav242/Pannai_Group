@@ -1,0 +1,196 @@
+/* =========================
+   Section
+========================= */
+.schools-section {
+    background: #f3f4f6;
+    padding: 64px 0;
+}
+
+/* =========================
+   Container
+========================= */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 16px;
+}
+
+/* =========================
+   Header
+========================= */
+.section-header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-header h2 {
+    font-size: 2.25rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 12px;
+}
+
+.section-header p {
+    max-width: 600px;
+    margin: auto;
+    color: #6b7280;
+}
+
+/* =========================
+   Grid
+========================= */
+.schools-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+@media (min-width: 768px) {
+    .schools-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .schools-grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+/* =========================
+   Card
+========================= */
+.school-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: fadeUp 0.6s ease forwards;
+
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.school-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   Icon
+========================= */
+.icon-box {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    margin-bottom: 12px;
+    transition: transform 0.3s ease;
+}
+
+.school-card:hover .icon-box {
+    transform: scale(1.1);
+}
+
+/* Icon Colors */
+.icon-box.primary { background: #1e3a8a; }
+.icon-box.accent  { background: #7c3aed; }
+.icon-box.gold    { background: #ca8a04; }
+.icon-box.navy    { background: #0f172a; }
+
+/* =========================
+   Title (College Name)
+========================= */
+.school-card h3 {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111827;
+
+    /* REMOVE DEFAULT SPACING */
+    margin: 0 0 8px 0;
+
+    /* ALIGNMENT FIX */
+    line-height: 1.3;
+    min-height: 44px;
+
+    /* Clamp to 2 lines */
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* =========================
+   Description
+========================= */
+.description {
+    font-size: 0.9rem;
+    color: #6b7280;
+    line-height: 1.5;
+
+    /* ALIGNMENT FIX */
+    min-height: 90px;
+    margin-bottom: 16px;
+}
+
+/* =========================
+   Stats
+========================= */
+.stats {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #e5e7eb;
+    padding-top: 16px;
+    margin-bottom: 16px;
+}
+
+.stat-value {
+    font-weight: 700;
+    color: #1e3a8a;
+}
+
+.stat-label {
+    display: block;
+    font-size: 0.75rem;
+    color: #6b7280;
+}
+
+/* =========================
+   Button
+========================= */
+.learn-more {
+    display: block;
+    text-align: center;
+    padding: 10px;
+    border-radius: 6px;
+    background: #1e3a8a;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+
+    margin-top: auto;
+}
+
+.learn-more:hover {
+    background: #162e6d;
+}
+
+/* =========================
+   Animation
+========================= */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(16px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
